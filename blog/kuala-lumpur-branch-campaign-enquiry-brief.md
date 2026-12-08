@@ -83,6 +83,8 @@ Record the results in the brief itself. Each channel gets a pass or a fix, the p
 
 The rehearsal also tests the page. Open it on a phone, submit the form, and confirm the confirmation message tells the enquirer what happens next. If the page and the desk disagree about hours or numbers, fix the page first.
 
+Include an organic-search enquiry in the rehearsal if the branch page is meant to attract visitors from search. When comparing providers for [search engine optimization Malaysia](https://www.blackstoneintelligence.com.my/seo-marketing-services), show them the branch page and one real customer question. Ask them to follow that question from the search result through to the desk, then record any mismatch in the same test sheet.
+
 ## Sign-Off, Review and What to Keep After Launch
 
 The brief ends with a sign-off block. It should list the page owner, the desk owner, the copy approver, and the person who authorised the campaign budget. Each signs and dates. A brief signed by only one person is a plan, not an agreement.
