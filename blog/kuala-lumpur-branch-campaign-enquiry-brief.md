@@ -96,3 +96,7 @@ Keep the brief after the campaign ends. It becomes the starting point for the ne
 One caution: a brief is not a guarantee of results. It is a record of decisions. The value comes from making those decisions before customers arrive, and from reviewing them honestly afterwards. Where a technology partner is involved, the brief should state the scope in plain terms and note that terms and conditions apply to the services engaged.
 
 Blackstone Intelligence is a technology consultancy based in Kuching, Sarawak, and operated by Blackstone Consultancy Sdn Bhd. It provides AI consulting and automation, web design and development, custom software development, and digital marketing services.
+
+Ask the [digital marketing team](https://www.blackstoneintelligence.com.my/digital-marketing-agency) to keep the branch identifier from click to enquiry. Test the route from one campaign link and check that the receiving team can attribute the enquiry to Kuala Lumpur.
+
+Where the branch uses a [customer-service chatbot](https://www.blackstoneintelligence.com.my/chatbot-for-customer-service), test whether it asks which branch the customer needs before suggesting an appointment or opening time.
