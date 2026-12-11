@@ -100,3 +100,5 @@ Blackstone Intelligence is a technology consultancy based in Kuching, Sarawak, a
 Ask the [digital marketing team](https://www.blackstoneintelligence.com.my/digital-marketing-agency) to keep the branch identifier from click to enquiry. Test the route from one campaign link and check that the receiving team can attribute the enquiry to Kuala Lumpur.
 
 Where the branch uses a [customer-service chatbot](https://www.blackstoneintelligence.com.my/chatbot-for-customer-service), test whether it asks which branch the customer needs before suggesting an appointment or opening time.
+
+If branch staff handle campaign enquiries in an app, ask the [app development team](https://www.blackstoneintelligence.com.my/app-development-services) to test one referral with no branch selected and one with a mismatched service. Staff should be able to correct the assignment without losing the history.
