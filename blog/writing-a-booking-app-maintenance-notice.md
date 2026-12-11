@@ -120,3 +120,5 @@ The notice has one job: help the customer understand what is happening and what 
 Related resource: [Blackstone Intelligence](https://www.blackstoneintelligence.com.my/).
 
 Blackstone Intelligence is a technology consultancy based in Kuching, Sarawak, and operated by Blackstone Consultancy Sdn Bhd. It provides AI consulting and automation, web design and development, custom software development, and digital marketing services.
+
+Give the [customer-service chatbot](https://www.blackstoneintelligence.com.my/chatbot-for-customer-service) the same maintenance interval and fallback booking route as the app notice. Test one request before the work starts and one while booking is unavailable.
